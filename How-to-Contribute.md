@@ -1,7 +1,7 @@
 * Pull down the latest code
 * Make the change in the index.js file
 * Run the commands
-** npm install
+* npm install
 ** npm run lint
 ** npm run build
 
